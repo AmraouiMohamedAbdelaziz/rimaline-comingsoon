@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Rimaline — Coming soon" />
+    <title>Rimaline — Coming soon</title>
+
+    <link rel="icon" href="assets/hero.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand" href="#">
+          <!-- <img class="brand-logo" src="assets/logov2.png" alt="Rimaline" /> -->
+          <span class="brand-name">Rimaline</span>
+        </div>
+
+        <!-- <nav class="nav">
+          <a class="nav-link" href="#notify">Me notifier</a>
+          <a class="nav-link" href="#contact">Contact</a>
+        </nav> -->
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="container hero">
+        <section class="hero-left">
+          <p class="badge">Bientôt disponible</p>
+
+          <h1 class="title">Rimaline un centre d'enrichissement culturel.</h1>
+
+          <p class="subtitle">
+            Un espace pour ancrer l’identité et cultiver l’excellence.
+          </p>
+
+          <!-- <form id="notify" class="form" onsubmit="return false;">
+            <label class="sr-only" for="email">Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="Ton email pour être averti(e)"
+              autocomplete="email"
+              required
+            />
+            <button type="submit">Me notifier</button>
+            <p class="form-hint">Pas de spam. Juste une alerte au lancement.</p>
+          </form> -->
+
+          <!-- <div class="meta">
+            <div class="meta-item">
+              <span class="dot"></span>
+              <span>Accessible sur mobile</span>
+            </div>
+            <div class="meta-item">
+              <span class="dot"></span>
+              <span>FR / EN / AR (bientôt)</span>
+            </div>
+          </div> -->
+
+          <!-- <div id="contact" class="contact">
+            <span>Contact :</span>
+            <a href="mailto:contact@rimaline.com">contact@rimaline.com</a>
+          </div> -->
+        </section>
+
+        <aside class="hero-right" aria-hidden="true">
+          <div class="visual">
+            <img class="hero-img" src="assets/hero.svg" alt="" />
+            <!-- <div class="pill-row">
+              <span class="pill">Culture</span>
+              <span class="pill">Jeux</span>
+              <span class="pill">Progrès</span>
+            </div> -->
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <small
+          >© <span id="y"></span> Rimaline Inc. Tous droits réservés.</small
+        >
+        <!-- <small>
+          <a href="#" aria-label="Politique de confidentialité"
+            >Confidentialité</a
+          >
+        </small> -->
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
